@@ -51,8 +51,8 @@ Shared versions live under `catalog:` in `pnpm-workspace.yaml`. Workspace packag
 
 ## Prerequisites
 
-- Node.js `24.17.0` (pinned via `engines`)
-- pnpm `11.10.0` (pinned via `packageManager`)
+- Node.js `26.x` (pinned to `26.14.0` in `.node-version`, `26.x` via `engines`)
+- pnpm `12.x` (pinned to `12.26.0` via `packageManager`)
 - Docker (for local MongoDB)
 
 ## Development
@@ -111,7 +111,7 @@ Two separate [Vercel](https://vercel.com) projects from this monorepo. Each app 
 | `portfolio` | `apps/portfolio` | emilshr.com | [`apps/portfolio/.env.example`](apps/portfolio/.env.example) |
 | `journeys` | `apps/journeys` | burntclutchproject.com | [`apps/journeys/.env.example`](apps/journeys/.env.example) |
 
-**Vercel project settings (both):** Node.js 22.x; enable **Include source files outside of the Root Directory** (for `packages/payload-types`).
+**Vercel project settings (both):** Node.js 26.x; enable **Include source files outside of the Root Directory** (for `packages/payload-types`).
 
 **Portfolio env (production):** `MONGODB_URI` (Atlas SRV), `PAYLOAD_SECRET`, `NEXT_PUBLIC_SERVER_URL`, R2 vars (required — no local disk on Vercel), Resend, `JOURNEYS_SITE_URL`, `JOURNEYS_REVALIDATE_URL`, `REVALIDATE_SECRET`.
 

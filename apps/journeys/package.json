@@ -45,5 +45,9 @@
     "tailwindcss": "catalog:",
     "tw-animate-css": "catalog:",
     "typescript": "catalog:"
+  },
+  "engines": {
+    "node": "26.x",
+    "pnpm": "12.x"
   }
 }

@@ -2,14 +2,14 @@ version: '3'
 
 services:
   payload:
-    image: node:18-alpine
+    image: node:26-alpine
     ports:
       - '3000:3000'
     volumes:
       - .:/home/node/app
       - node_modules:/home/node/app/node_modules
     working_dir: /home/node/app/
-    command: sh -c "yarn install && yarn dev"
+    command: sh -c "npm install -g pnpm@12.26.0 && pnpm install && pnpm dev:portfolio"
     depends_on:
       - mongo
     env_file:
